@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Industrial Microbiology Portfolio"
+message: "If you use or reference this repository, please cite it using the metadata below."
+type: software
+
+authors:
+  - family-names: "Majiwa"
+    given-names: "Brian Odhiambo"
+    orcid: "https://orcid.org/0009-0004-6075-4637"
+
+repository-code: "https://github.com/brianmajiwa/Industrial-Microbiology-Portfolio"
+
+url: "https://github.com/brianmajiwa/Industrial-Microbiology-Portfolio"
+
+abstract: >
+  A professional technical portfolio demonstrating industrial microbiology,
+  laboratory quality systems, contamination control, food safety,
+  laboratory methodologies, scientific documentation, and applied
+  data analytics through evidence-based projects.
+
+keywords:
+  - Industrial Microbiology
+  - Laboratory Science
+  - Food Safety
+  - Quality Systems
+  - Laboratory Quality
+  - Process Improvement
+  - Data Analytics
+  - Scientific Documentation
+
+license: MIT
+
+version: "1.0.0"
+
+date-released: "2026-07-04"
